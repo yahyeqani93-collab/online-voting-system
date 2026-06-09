@@ -1,0 +1,6 @@
+{
+  "name": "University Online Voting System",
+  "description": "A secure, modern university election platform where students can register, login, and vote for candidates. Admin can manage elections, candidates, and view live results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
